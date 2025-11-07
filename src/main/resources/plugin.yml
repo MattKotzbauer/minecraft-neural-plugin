@@ -1,0 +1,11 @@
+name: NeuralPlugin
+version: ${version}
+main: com.neural.plugin.NeuralPlugin
+api-version: '1.21'
+description: Neural network control for Minecraft mobs
+author: mkotz
+
+commands:
+  neural:
+    description: Neural network commands
+    usage: /neural <subcommand>
